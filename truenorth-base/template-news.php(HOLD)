@@ -1,0 +1,112 @@
+<?php 
+/* Template Name: News */ 
+
+get_header(); ?>
+
+
+<!-- Hero
+================================================== -->
+<div class="hero uk-position-relative" uk-slideshow="min-height:350; ratio:1200:350">
+   
+	<ul id="top" class="uk-slideshow-items">
+		<li>
+			<img src="<?php echo get_template_directory_uri(); ?>/images/hero-news.jpg" alt="" uk-cover>
+			<div class="uk-position-cover" style="background-color:rgba(0,0,0,0.3);"></div>			
+			<img src="<?php echo get_template_directory_uri(); ?>/images/truenorth-star.png" class="uk-position-center-left" style="width:100px; left:-50px;" />
+
+			<div class="uk-position-center uk-text-center uk-text-contrast">
+				<div class="uk-container">
+					<p class="uk-text-large uk-text-uppercase s4 uk-margin-remove" uk-scrollspy="cls: uk-animation-fade; delay: 500">The Latest Adventures</p>
+					<h1 class="uk-margin-small-top" uk-scrollspy="cls: uk-animation-fade; delay: 800">and Insights from TrueNorth.</h1>
+				</div>
+			</div>
+		</li>
+	</ul>
+
+</div>
+
+
+
+<!-- Signup
+================================================== -->
+<div class="uk-section uk-section-large uk-section-default">
+	<div class="uk-container">
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo05.jpg" uk-cover />
+				</div>
+			</div>
+
+			<div class="uk-width-expand@m">
+				<h2>Story Headline</h2>
+
+				<p>All of our plans are unique to you. We engage in a proprietary process that allows us to get to know you. Then, from there we can build a comprehensive plan that’s solely you and guided by your TrueNorth.</p>
+
+				<br />
+
+				<p><a href="#" class="uk-button uk-button-text">Read More</a></p>
+			</div>
+		</div>
+
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo05.jpg" uk-cover />
+				</div>
+			</div>
+
+			<div class="uk-width-expand@m">
+				<h2>Story Headline</h2>
+
+				<p>All of our plans are unique to you. We engage in a proprietary process that allows us to get to know you. Then, from there we can build a comprehensive plan that’s solely you and guided by your TrueNorth.</p>
+
+				<br />
+
+				<p><a href="#" class="uk-button uk-button-text">Read More</a></p>
+			</div>
+		</div>
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo05.jpg" uk-cover />
+				</div>
+			</div>
+
+			<div class="uk-width-expand@m">
+				<h2>Story Headline</h2>
+
+				<p>All of our plans are unique to you. We engage in a proprietary process that allows us to get to know you. Then, from there we can build a comprehensive plan that’s solely you and guided by your TrueNorth.</p>
+
+				<br />
+
+				<p><a href="#" class="uk-button uk-button-text">Read More</a></p>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+
+<!-- Signup
+================================================== -->
+<div class="uk-section uk-section-large uk-background-cover" style="background-image: url(<?php echo get_template_directory_uri(); ?>/images/section-background.png);">
+	<div class="uk-container">
+
+		<div class="uk-text-center uk-align-center uk-width-2-3@m">
+			<h2>Subscribe To Our Quarterly Email.</h2>
+			<div class="uk-margin"><input type="text" class="uk-input" placeholder="Be the first to hear from the TrueNorth Team" /></div>
+			<input type="button" class="uk-button uk-button-secondary" value="Subscribe Now" />
+		</div>
+
+	</div>
+</div>
+
+
+<?php get_footer(); ?>

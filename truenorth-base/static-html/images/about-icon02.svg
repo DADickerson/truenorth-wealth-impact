@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="125" viewBox="0 0 101 125">
+  <g id="Group_119" data-name="Group 119" transform="translate(-909.5 -3291.5)">
+    <path id="Icon_metro-trophy" data-name="Icon metro-trophy" d="M60.266,12.732V3.856H15.885v8.876H2.571v8.876a13.323,13.323,0,0,0,17.31,12.7,22.2,22.2,0,0,0,13.757,9.042V57.113H29.2a8.876,8.876,0,0,0-8.876,8.876h35.5a8.876,8.876,0,0,0-8.876-8.876H42.513V43.355A22.2,22.2,0,0,0,56.27,34.312a13.323,13.323,0,0,0,17.31-12.7V12.732ZM15.885,29.652a8.053,8.053,0,0,1-8.044-8.044V17.17h8.044v4.438a22.137,22.137,0,0,0,1.453,7.91A8.055,8.055,0,0,1,15.885,29.652ZM68.31,21.608a8.036,8.036,0,0,1-9.5,7.91,22.137,22.137,0,0,0,1.453-7.91V17.17H68.31v4.438Z" transform="translate(921.925 3319.144)" fill="#133930"/>
+    <path id="Icon_feather-shield" data-name="Icon feather-shield" d="M54,123s48-24,48-60V21L54,3,6,21V63C6,99,54,123,54,123Z" transform="translate(906 3291)" fill="none" stroke="#123930" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  </g>
+</svg>

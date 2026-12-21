@@ -1,0 +1,44 @@
+TrueNorth Wealth & Impact - static HTML version (from the truenorth-base theme)
+==============================================================================
+
+Open index.html in a browser to view the site. Every page is a plain .html file.
+
+  index.html            Home
+  about.html            About Us - team bios (click "See More"), FAQ, office, giving
+  services.html         Services - 4-step process + service tabs
+  news.html             News list;  news-post.html = single story template
+  contact.html          Contact form, office details, map, newsletter signup
+  client-portal.html    Links to TradePMR and RightCapital
+  meet-your-guide.html  Campaign landing page (schedule with Bryan or Troy, guide downloads)
+  404.html              Page not found
+
+What's real and what's placeholder
+  - Real: About page (all four bios, credentials, disclaimers, office, giving, FAQ),
+    Client Portal, Meet Your Guide, contact details, disclosure PDFs, photos and video.
+  - Placeholder: anything marked Lorem ipsum - the Home "process" steps, parts of
+    Services, news stories and photo captions. That text lived in the WordPress database.
+
+Forms
+  - Contact, newsletter and guide-download forms need a form service (e.g. Formspree,
+    Mailchimp). Set action="" on each <form>. Notes are in the code where to do it.
+  - The guide PDFs on Meet Your Guide still link to findtruenorth.com.
+  - "Schedule" buttons open the HubSpot meeting calendars (needs internet).
+
+GUIDE PDFs (meet-your-guide.html)
+---------------------------------
+- The four guides are shown as cards in the "Guide Library" section (search for: Guide Library).
+- Each card has a cover image, title, short description and the PDF link (the link appears
+  twice per card: on the cover and on the button - change both).
+- Cards are locked until a visitor enters their email once; after that every guide opens
+  directly (the browser remembers it). To hook the email up to a real list, put your form
+  service URL in action="" on <form id="guide-form">.
+- To remove the email gate entirely, add  is-unlocked  to the section's class:
+  <div id="guides" class="... guides-section is-unlocked">
+
+PARALLAX (slow-scrolling images)
+--------------------------------
+- Any element with  data-parallax="0.15"  scrolls at a slower speed than the page.
+  Works on sections with a background-image, and on <img ... uk-cover> / <video ... uk-cover>.
+- The number is the strength: 0.05 = barely moves, 0.15 = normal, 0.2 = strong.
+- Delete the attribute to turn it off for that image. Add it to any other section to turn it on.
+- It switches off automatically for visitors who have "reduce motion" set on their device.

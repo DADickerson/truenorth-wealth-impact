@@ -1,0 +1,519 @@
+<?php 
+/* Template Name: About */ 
+
+get_header(); ?>
+
+
+<!-- Hero
+================================================== -->
+<div class="hero uk-position-relative" uk-slideshow="min-height:350; ratio:1200:350">
+   
+	<ul id="top" class="uk-slideshow-items">
+		<li>
+			<img src="<?php echo get_template_directory_uri(); ?>/images/hero-about.jpg" alt="" uk-cover>
+			<div class="uk-position-cover" style="background-color:rgba(0,0,0,0.3);"></div>			
+			<img src="<?php echo get_template_directory_uri(); ?>/images/truenorth-star.png" class="uk-position-center-left star" />
+			
+			<div class="uk-position-center uk-text-center uk-text-contrast">
+				<div class="uk-container">
+					<h1 class="uk-margin-remove-top" uk-scrollspy="cls: uk-animation-fade; delay: 800">Find Your TrueNorth</h1>
+					<p class="uk-width-2-3@m uk-align-center" uk-scrollspy="cls: uk-animation-slide-bottom-small; delay: 800">Working with us feels like taking a meaningful pause, a deep breath. It’s a chance to look inward, to discover what is really important to you. Our personalized plans aim to address all aspects of life - from personal goals and growing passions through to, of course, finances.</p>
+				</div>
+			</div>
+		</li>
+	</ul>
+
+</div>
+
+
+<!-- Banner
+================================================== -->
+<div class="uk-section uk-section-gray">
+	<div class="uk-container">
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-1-2@m">
+				<h2 uk-parallax="opacity: 0,1; y: 25,0; end: 50vh + 50%;">So what is the first step?<br />Finding your direction.</h2>
+				<p class="lh8" uk-parallax="opacity: 0,1; end: 50vh + 50%;"">Through our conversations with you, we will uncover where you want to go and what’s needed for your journey. From retirement planning, estate transfer strategies to investments, we’ll recommend the tools needed to reach your destination. Together, we’ll leverage our collective wisdom and experience to help guide your path forward.</p>
+			</div>
+			<div class="uk-width-expand@m">
+				<div class="uk-cover-container" uk-parallax="opacity: 0,1; y: 45,0; end: 50vh + 50%;">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/bg-photo01.jpg" uk-cover />
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Pattern
+================================================== -->
+<div class="uk-section uk-background-cover" style="background-image: url(<?php echo get_template_directory_uri(); ?>/images/section-background.png);">
+	<div class="uk-container">
+
+		<div class="uk-grid-divider uk-flex-center" uk-grid>
+			<div class="uk-width-1-5@m">
+				<h2>Our Team</h2>
+			</div>
+			<div class="uk-width-2-3@m">
+				<p class="font12 w400">Together, Bryan Vowels and Troy Stovern have crafted a truly distinctive way of looking at wealth that has served clients for over 20 years.</p>
+				<p>We believe wealth planning can mean so much more than the bottom line. This is the philosophy that guides how we advise and how we live our lives.</p>
+				&nbsp;
+			</div>
+		</div>
+		
+	</div>
+</div>
+
+
+<!-- Team
+================================================== -->
+<div class="uk-section uk-section-stone uk-text-contrast">
+	<div class="uk-container">
+		
+		<div class="uk-child-width-expand@m" uk-grid>
+			<div>
+				<div class="uk-cover-container uk-transition-toggle uk-background-primary">
+					<canvas width="300" height="300"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo.jpg" alt="" uk-cover />
+					<div class="uk-transition-fade uk-position-cover uk-overlay uk-overlay-default uk-text-stone uk-flex uk-flex-center uk-flex-middle">
+						<span class="uk-transition-fade" uk-icon="icon: user; ratio: 2"></span>
+					</div>
+					<a href="#modal-bryan" class="uk-position-cover" uk-toggle></a>
+				</div>
+				<p>
+					<span class="w500">Bryan Vowels, CFP<sup>&reg;</sup>, CFA<sup>&reg;</sup></span><br />
+					<span class="font7">Financial Guide, Founding Partner, CEO</span><br />
+					<a href="#modal-bryan" class="uk-button uk-button-text font7" uk-toggle>See More</a>
+				</p>
+
+				<div id="modal-bryan" class="uk-flex-top uk-modal-container" uk-modal>
+					<div class="uk-modal-dialog uk-modal-body uk-margin-auto-vertical">
+
+						<button class="uk-modal-close-default" type="button" uk-close></button>
+
+						<div uk-grid>
+							<div class="uk-width-1-4@m">
+								<div class="uk-cover-container uk-background-primary">
+									<canvas width="300" height="300"></canvas>
+									<img src="<?php echo get_template_directory_uri(); ?>/images/photo.jpg" alt="" uk-cover />
+								</div>
+							</div>
+							<div class="uk-width-expand@m">
+								<h2 class="uk-margin-remove">Bryan Vowels, CFP<sup>&reg;</sup>, CFA<sup>&reg;</sup></h2>
+								<p class="uk-margin-remove-top"><strong>Financial Guide<br />Founding Partner, CEO</strong></p>
+
+								<div class="font8">
+									<p>Meet your guide who can help navigate your situation. Bryan is ready to start running toward your goals because that’s how he approaches his life. Before co-founding TrueNorth, Bryan was a national bank examiner for the U.S. Treasury Department, a banker and served as a financial advisor and branch manager for a national investment firm’s local branch for nearly 20 years. Outside of finance, another passion lies with the ASPIRE Scholarship Program. He founded it together with his wife, Leticia, to support single parents in attaining an education.</p>
+
+									<p>To recharge his can-do attitude, he loves spending time with his wife, three children (Kendall, Landon, and Jensen) and friends. You can find him kayaking, hiking or in his nirvana, spending time in clear streams fishing for Smallmouth Bass. If he’s not “gone fishing” you’ll have to widen your search to anywhere in the U.S. and overseas because he’s always ready for a travel adventure.</p>
+
+									<p>His motto? “Carpe Diem” – Seize the Day.  Love God, love and serve others, and enjoy the journey.</p>
+
+									<ul class="uk-list">
+										<li><strong>Credentials:</strong>
+											<ul class="uk-list uk-list-square">
+												<li>Chartered Financial Analyst® Designation (CFA®)</li>
+												<li>CERTIFIED FINANCIAL PLANNER<sup>&trade;</sup> professional</li>
+												<li>MBA – University of Arkansas</li>
+												<li>BSBA, Economics and Finance – Missouri Southern State University</li>
+											</ul>
+										</li>
+
+										<li><strong>Experience:</strong>
+											<ul class="uk-list uk-list-square">
+												<li>25+ Years of experience in the industry</li>
+												<li>Forbes Best in State Wealth Advisors six consecutive years*</li>
+												<li>Over 20 years as CEO or Branch Manager</li>
+												<li>Twice named 100 best Branch Managers in America by “On Wall Street” Magazine**</li>
+											</ul>
+										</li>
+									</ul>
+								</div>
+
+								<div class="font6 lh3">
+									<p>**The On Wall Street ranking of Top 100 Branch Manager was awarded to BRYAN VOWELS in 2011  for the period of 1/1/2010 – 12/31/2010 and in 2014 for the period of  1/1/2013 – 12/31/2013.</p>
+
+									<p>On Wall Street's Top 100 Branch Manager Honorees, as identified by On Wall Street, uses criteria, such as dedication to the goal of providing superior client service; ability to identify, recruit, develop, retain and reward talented advisors; and commitment to excellence in creating an effective and competitive marketing strategy. The Honorees are selected from the pool of nominees by judges chosen by On Wall Street and are not indicative of future performance or representative of any one client’s experience. Investors must carefully choose the right advisor for their own situation and perform their own due diligence. Ratings should not be considered an endorsement of the adviser by any client. On Wall Street is not a client of TRUENORTH WEALTH & IMPACT, nor do they receive a fee in exchange for rankings.</p>
+
+
+									<p>Certified Financial Planner Board of Standards Center for Financial Planning, Inc. owns and licenses the certification marks CFP®, CERTIFIED FINANCIAL PLANNER™, and CFP® (with plaque design) in the United States to Certified Financial Planner Board of Standards, Inc., which authorizes individuals who successfully complete the organization’s initial and ongoing certification requirements to use the certification marks.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div>
+				<div class="uk-cover-container uk-transition-toggle uk-background-primary">
+					<canvas width="300" height="300"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo.jpg" alt="" uk-cover />
+					<div class="uk-transition-fade uk-position-cover uk-overlay uk-overlay-default uk-text-stone uk-flex uk-flex-center uk-flex-middle">
+						<span class="uk-transition-fade" uk-icon="icon: user; ratio: 2"></span>
+					</div>
+					<a href="#modal-troy" class="uk-position-cover" uk-toggle></a>
+				</div>
+				<p>
+					<span class="w500">Troy Stovern, CFP®</span><br />
+					<span class="font7">Financial Guide, Founding Partner, COO</span><br />
+					<a href="#modal-troy" class="uk-button uk-button-text font7" uk-toggle>See More</a>
+				</p>
+
+				<div id="modal-troy" class="uk-flex-top uk-modal-container" uk-modal>
+					<div class="uk-modal-dialog uk-modal-body uk-margin-auto-vertical">
+
+						<button class="uk-modal-close-default" type="button" uk-close></button>
+
+						<div uk-grid>
+							<div class="uk-width-1-4@m">
+								<div class="uk-cover-container uk-background-primary">
+									<canvas width="300" height="300"></canvas>
+									<img src="<?php echo get_template_directory_uri(); ?>/images/photo.jpg" alt="" uk-cover />
+								</div>
+							</div>
+							<div class="uk-width-expand@m">
+								<h2 class="uk-margin-remove">Troy Stovern, CFP<sup>&reg;</sup></h2>
+								<p class="uk-margin-remove-top"><strong>Financial Guide<br />Founding Partner, COO</strong></p>
+
+								<div class="font8">
+									<p>Set out on your financial journey with confidence, knowing Troy is your seasoned guide, skilled at helping navigate the twists and turns of life. He’s taking note of your coordinates and marking the trail ahead to make sure every step is a meaningful one. Just like he’s done in his own life. Troy brings over 20 years of financial experience to the team. Troy's personal mission is to be the best financial guide and teacher for his clients so that they are free to spend their time exactly how they want.</p>
+
+
+									<p>When he’s not acting as a compass for clients’ journeys, Troy and his wife, Kristin, are also enjoying the journey of life along with their three children. Together, they’re making memories hiking, spending time in the mountains, hanging out with family and friends by the pool or watching their youngest son play a lot of soccer and basketball games. Troy also enjoys cycling, the Kansas City Chiefs, St. Louis Cardinals and the trials and tribulations of Mizzou sports.</p>
+
+									<ul class="uk-list">
+										<li><strong>Credentials:</strong>
+											<ul class="uk-list uk-list-square">
+												<li>CERTIFIED FINANCIAL PLANNER<sup>&trade;</sup> professional</li>
+												<li>BSBA, Economics and Finance – Missouri Southern State University</li>
+											</ul>
+										</li>
+
+										<li><strong>Experience:</strong>
+											<ul class="uk-list uk-list-square">
+												<li>20+ Years of experience in the industry</li>
+												<li>Forbes Best in State Wealth Advisors six consecutive years*</li>
+												<li>Past President of Children’s Haven of Southwest Missouri and former campaign co-chair for the United Way</li>
+												<li>Current Chair of The Philanthropic Society Explore Committee</li>
+											</ul>
+										</li>
+									</ul>
+								</div>
+
+								<div class="font6 lh3">
+									<p>Certified Financial Planner Board of Standards Center for Financial Planning, Inc. owns and licenses the certification marks CFP®, CERTIFIED FINANCIAL PLANNER™, and CFP® (with plaque design) in the United States to Certified Financial Planner Board of Standards, Inc., which authorizes individuals who successfully complete the organization’s initial and ongoing certification requirements to use the certification marks.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div>
+				<div class="uk-cover-container uk-transition-toggle uk-background-primary">
+					<canvas width="300" height="300"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo.jpg" alt="" uk-cover />
+					<div class="uk-transition-fade uk-position-cover uk-overlay uk-overlay-default uk-text-stone uk-flex uk-flex-center uk-flex-middle">
+						<span class="uk-transition-fade" uk-icon="icon: user; ratio: 2"></span>
+					</div>
+					<a href="#modal-cari" class="uk-position-cover" uk-toggle></a>
+				</div>
+				<p>
+					<span class="w500">Cari Ray</span><br />
+					<span class="font7">Director of Operations</span><br />
+					<a href="#modal-cari" class="uk-button uk-button-text font7" uk-toggle>See More</a>
+				</p>
+
+				<div id="modal-cari" class="uk-flex-top uk-modal-container" uk-modal>
+					<div class="uk-modal-dialog uk-modal-body uk-margin-auto-vertical">
+
+						<button class="uk-modal-close-default" type="button" uk-close></button>
+
+						<div uk-grid>
+							<div class="uk-width-1-4@m">
+								<div class="uk-cover-container uk-background-primary">
+									<canvas width="300" height="300"></canvas>
+									<img src="<?php echo get_template_directory_uri(); ?>/images/photo.jpg" alt="" uk-cover />
+								</div>
+							</div>
+							<div class="uk-width-expand@m">
+								<h2 class="uk-margin-remove">Cari Ray</h2>
+								<p class="uk-margin-remove-top"><strong>Director of Operations</strong></p>
+
+								<div class="font8">
+									<p>Operations leader and first point of contact for account questions, Cari is keeping us all in line and marching forward. She is caring, understanding, and will conquer the terrain. Every crew needs a Cari. Her knowledge and experience ensure our clients receive the best possible service.</p>
+
+									<p>Outside of the TrueNorth grounds, she enjoys spending time with her husband, Jason, and two sons. Her whole crew loves all outdoor activities including fishing, hunting, and gardening.</p>
+
+									<ul class="uk-list uk-list-square">
+										<li>20+ years of experience</li>
+										<li>Joined the team in 2017 after spending the previous 14 years as Assistant Branch Manager at Southwest Missouri Bank in Joplin, MO.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div>
+				<div class="uk-cover-container uk-background-primary uk-transition-toggle">
+					<canvas width="300" height="300"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo.jpg" alt="" uk-cover />
+					<div class="uk-transition-fade uk-position-cover uk-overlay uk-overlay-default uk-text-stone uk-flex uk-flex-center uk-flex-middle">
+						<span class="uk-transition-fade" uk-icon="icon: user; ratio: 2"></span>
+					</div>
+					<a href="#modal-maegan" class="uk-position-cover" uk-toggle></a>
+				</div>
+				<p>
+					<span class="w500">Maegan Linden</span><br />
+					<span class="font7">Director of Client Experience</span><br />
+					<a href="#modal-maegan" class="uk-button uk-button-text font7" uk-toggle>See More</a>
+				</p>
+
+				<div id="modal-maegan" class="uk-flex-top uk-modal-container" uk-modal>
+					<div class="uk-modal-dialog uk-modal-body uk-margin-auto-vertical">
+
+						<button class="uk-modal-close-default" type="button" uk-close></button>
+
+						<div uk-grid>
+							<div class="uk-width-1-4@m">
+								<div class="uk-cover-container uk-background-primary">
+									<canvas width="300" height="300"></canvas>
+									<img src="<?php echo get_template_directory_uri(); ?>/images/photo.jpg" alt="" uk-cover />
+								</div>
+							</div>
+							<div class="uk-width-expand@m">
+								<h2 class="uk-margin-remove">Maegan Linden</h2>
+								<p class="uk-margin-remove-top"><strong>Director of Client Experience</strong></p>
+
+								<div class="font8">
+									<p>As our team member looking over your experience, Maegan keeps everything up to TrueNorth standards. Thanks to her, you won’t be getting lost on a winding path. Your experience should be seamless and stress-free from the moment you contact us. She’ll be ensuring the entirety of your planning process remains enjoyable.</p>
+
+
+									<p>When she’s not keeping your path up to code, she enjoys spending time outside with her family and friends at the pool and biking. Maegan and her husband, Alan, live a fun-filled life with their son and daughter.</p>
+
+									<ul class="uk-list uk-list-square">
+										<li>15 years of experience, 10+ years with the team.</li>
+										<li>Missouri Southern State University with a bachelor’s degree in marketing</li>
+										<li>Volunteers at Hope City Church in Joplin, MO and at her son’s school.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+		<div class="uk-child-width-expand@m uk-text-center uk-margin-large-top" uk-grid>
+			<div>
+				<img src="<?php echo get_template_directory_uri(); ?>/images/icon01.svg" uk-svg />
+				<p>CERTIFIED FINANCIAL PLANNER<sup>&trade;</sup> professional</p>
+			</div>
+			<div>
+				<img src="<?php echo get_template_directory_uri(); ?>/images/icon02.svg" uk-svg />
+				<p>Forbes Best-In-State Wealth Advisors<br />(2018-2023)*</p>
+			</div>
+			<div>
+				<img src="<?php echo get_template_directory_uri(); ?>/images/icon03.svg" uk-svg />
+				<p>CFA® Chartered Financial Analyst®</p>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+
+<!-- Default
+================================================== -->
+<div class="uk-section uk-section-default uk-section-large">
+	<div class="uk-container">
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo02.jpg" alt="" uk-cover />
+				</div>
+			</div>
+			<div class="uk-width-expand@m">
+				<h2>A place to focus your goals.</h2>
+				<p>Our 12-acre property in Joplin, MO is our TrueNorth made real – a space intentionally created to facilitate our approach of helping people align their wealth goals with their identity and purpose. Here, among the serenity of nature, our clients can take a deep breath, and completely focus on the path ahead. We’re so grateful we’re able to create a space where clients can truly ground themselves as we plan for their future.</p>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+
+<!-- Gallery
+================================================== -->
+<div class="uk-section uk-section-primary uk-preserve-color uk-text-contrast uk-text-center">
+	<div class="uk-container">
+		<h2>A rich life is greater than the bottom line.</h2>
+		<p class="uk-width-3-4@m uk-align-center">TrueNorth believes in being of service to others. Just as we advocate for our clients, we believe in building a better community for all. TrueNorth has committed to give a portion of revenue to charitable organizations throughout the region.</p>
+	</div>
+
+	<div class="uk-position-relative uk-visible-toggle uk-margin carousel2" tabindex="-1" uk-slider="clsActivated: uk-transition-active; center:true">
+
+		<div class="uk-slider-items uk-grid-small">
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo03.jpg" alt="" uk-cover />
+					
+					<div class="caption uk-transition-slide-bottom">
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo03.jpg" alt="" uk-cover />
+					
+					<div class="caption uk-transition-slide-bottom">
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo03.jpg" alt="" uk-cover />
+					
+					<div class="caption uk-transition-slide-bottom">
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo03.jpg" alt="" uk-cover />
+					
+					<div class="caption uk-transition-slide-bottom">
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo03.jpg" alt="" uk-cover />
+					
+					<div class="caption uk-transition-slide-bottom">
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="uk-width-1-2@m">
+				<div class="uk-cover-container">
+					<canvas width="600" height="400"></canvas>
+					<img src="<?php echo get_template_directory_uri(); ?>/images/photo03.jpg" alt="" uk-cover />
+					
+					<div class="caption uk-transition-slide-bottom">
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="uk-text-center uk-light uk-margin">
+			<a href uk-slidenav-previous uk-slider-item="previous"></a>
+			   <a href uk-slidenav-next uk-slider-item="next"></a>
+		   </div>
+	</div>
+
+	<script>
+		document.addEventListener('DOMContentLoaded', function() {
+			var slider = UIkit.slider('.uk-slider');
+			
+			slider.on('afterItemVisible', function() {
+				var centeredItem = slider.slides[slider.index()];
+				// Remove previously added class from previously centered item
+				document.querySelector('.uk-slider-item.centered').classList.remove('centered');
+				// Add class to the currently centered item
+				centeredItem.classList.add('centered');
+			});
+		});
+	</script>
+
+	<p><a href="<?php echo home_url(); ?>/contact/" class="uk-button uk-button-secondary">Find Out More</a></p>
+</div>
+
+
+<!-- Pattern
+================================================== -->
+<div class="uk-section uk-section-large uk-background-cover" style="background-image: url(<?php echo get_template_directory_uri(); ?>/images/section-background.png);">
+	<div class="uk-container">
+		
+		<div class="uk-width-3-4@m uk-align-center">
+			<div class="uk-grid-divider" uk-grid>
+				<div class="uk-width-auto@m">
+					<h2>FAQ</h2>
+				</div>
+				<div class="uk-width-3-5@m">
+					<p class="font12">We believe in a truly different way of looking at wealth. See how we can help you find your purpose.</p>
+				</div>
+			</div>
+	
+			<ul uk-accordion>
+				<li class="uk-open">
+					<a class="uk-accordion-title" href>What is a financial advisor?</a>
+					<div class="uk-accordion-content">
+						<p>A financial advisor is an investment professional who can assist you in creating and implementing a personalized plan to pursue your financial goals, from college planning to retirement and more. At TrueNorth, we see ourselves as stewards of resources; so we go beyond traditional financial advisory responsibilities, looking for ways to shield clients from unexpected life changes and to leverage your wealth for causes that are meaningful to you.</p>
+					</div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href>Are you a fiduciary?</a>
+					<div class="uk-accordion-content">
+						<p>Yes. By adhering to this title, we abide by the definition of fiduciaries, which means we are legally required to put the clients’ interests ahead of our own. We have a duty to act in the best financial interests of you and are held to the highest standards of conduct. And we proudly hold ourselves to that standard.</p>
+					</div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href>How do you get paid?</a>
+					<div class="uk-accordion-content">
+						<p>In short, the better you do, the better we do. From a financial standpoint, yes, we do have an incentive to help you grow your wealth. We charge fees based on a percentage of assets under management and we assess those quarterly. We can speak to specifics in-person as our fees vary according to various factors and services.</p>
+					</div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href>Who is your custodian?</a>
+					<div class="uk-accordion-content">
+						<p>There’s a lot we could share here, but we employ the services of First Clearing and TradePMR for the back-end of our investing operations. If you want all the specifics, please reach out to us.</p>
+					</div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href>What are your qualifications?</a>
+					<div class="uk-accordion-content">
+						<p>Bryan and Troy have over 45 combined years of experience in the financial services industry, both having worked as national bank examiners for the U.S. Treasury Department. They’re both CERTIFIED FINANCIAL PLANNERTM professionals (CFP®), meaning they adhere to a professional Code of Ethics and fulfill annual continuing education requirements. Bryan and Troy have consistently been recognized and ranked as Forbes Best-In-State Wealth Advisors (2018-2023). For more information, visit our About Us page at findtruenorth.com.</p>
+					</div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href>How will our relationship work?</a>
+					<div class="uk-accordion-content">
+						<p>As part of a multi-phase discovery process, TrueNorth will create a fully customized plan, based on your goals, needs, and financial situation. Once approved, we’ll implement your plan and continue to check in. We’ll share quarterly reports and schedule periodic review meetings to stay up to date with any life changes. You’ll continue to hear from us and we’ll want to continue hearing from you. For a full description of our process, visit our Services page at findtruenorth.com.</p>
+					</div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href>What asset allocation will you use?</a>
+					<div class="uk-accordion-content">
+						<p>Asset allocation can mean something different for every person we work with. How we choose this will be determined by the level of risk you’re comfortable with, your age and your current financial situation.</p>
+					</div>
+				</li>
+			</ul>
+	
+	
+			<p class="uk-text-center uk-margin-large-top"><a href="<?php echo home_url(); ?>/contact/" class="uk-button uk-button-secondary">Find Your Purpose</a></p>
+		</div>
+
+	</div>
+</div>
+
+
+<?php get_footer(); ?>

@@ -1,0 +1,1484 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/logo.svg",
+                "alt": "TrueNorth Wealth & Impact"
+            },
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "About Us",
+                            "url": "{{page:about}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Services",
+                            "url": "{{page:services}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "News",
+                            "url": "{{page:news}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Client Portal",
+                            "url": "{{page:client-portal}}"
+                        }
+                    }
+                }
+            ],
+            "link_url_2": "#offcanvas-nav"
+        },
+        "footer": {
+            "image": {
+                "$img": "images/logo-icon.png",
+                "alt": "TrueNorth"
+            },
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "About Us",
+                            "url": "{{page:about}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Services",
+                            "url": "{{page:services}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "News",
+                            "url": "{{page:news}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Client Portal",
+                            "url": "{{page:client-portal}}"
+                        }
+                    }
+                }
+            ],
+            "text": "<strong>Disclosures</strong>",
+            "items_2": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "View Form CRS",
+                            "url": "{{asset:images/TWI-Form-CRS-updated.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "View Form ADV II",
+                            "url": "{{asset:images/TWI-ADV-2A-5.16.2024.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "View Wrap Brochure",
+                            "url": "{{asset:images/TWI-ADV-2A-Wrap-Brochure-5.16.2024.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Privacy Policy",
+                            "url": "{{asset:images/TWI-Privacy-Policy-Notice-12.01.2023.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Website Disclaimer",
+                            "url": "{{asset:images/TrueNorth-Website-Legal-Disclaimer.pdf}}"
+                        }
+                    }
+                }
+            ],
+            "text_2": "2026",
+            "text_3": "TrueNorth Wealth &amp; Impact. TrueNorth does not provide tax, legal or accounting advice.",
+            "text_4": "<strong>Office Address:</strong>",
+            "text_5": "4037 Gateway Drive",
+            "text_6": "Joplin, MO 64804",
+            "text_7": "<strong>Phone:</strong> <a href=\"tel:4174349400\">417-434-9400</a>",
+            "link_url": "https://www.linkedin.com/company/truenorth-wealth-and-impact",
+            "link_url_2": "#top",
+            "text_8": "BACK TO TOP",
+            "image_2": {
+                "$img": "images/top-arrow.png",
+                "alt": ""
+            },
+            "items_3": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Home",
+                            "url": "{{page:index}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "About Us",
+                            "url": "{{page:about}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Services",
+                            "url": "{{page:services}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "News",
+                            "url": "{{page:news}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Client Portal",
+                            "url": "{{page:client-portal}}"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "TrueNorth Wealth & Impact in Joplin, Missouri helps you align your wealth with your values and long-term goals.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "items": [
+                        {
+                            "video_url": "{{asset:images/hero.mp4}}",
+                            "image": {
+                                "$img": "images/hero-home.jpg",
+                                "alt": ""
+                            },
+                            "image_2": {
+                                "$img": "images/truenorth-star.png",
+                                "alt": ""
+                            },
+                            "text": "Welcome to TrueNorth",
+                            "heading": "Find your passion, your purpose, your TrueNorth.",
+                            "link": {
+                                "$link": {
+                                    "title": "Find Your Purpose",
+                                    "url": "{{page:about}}"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "body",
+                    "heading": "<span class=\"fade-word\">Working</span> <span class=\"fade-word\">with</span> <span class=\"fade-word\">us</span> <span class=\"fade-word\">feels</span> <span class=\"fade-word\">like</span> <span class=\"fade-word\">taking</span> <span class=\"fade-word\">a</span> <span class=\"fade-word\">meaningful</span> <span class=\"fade-word\">pause,</span> <span class=\"fade-word\">a</span> <span class=\"fade-word\">deep</span> <span class=\"fade-word\">breath.</span> <span class=\"fade-word\">It&rsquo;s</span> <span class=\"fade-word\">a</span> <span class=\"fade-word\">chance</span> <span class=\"fade-word\">to</span> <span class=\"fade-word\">look</span> <span class=\"fade-word\">inward,</span> <span class=\"fade-word\">to</span> <span class=\"fade-word\">discover</span> <span class=\"fade-word\">what</span> <span class=\"fade-word\">is</span> <span class=\"fade-word\">really</span> <span class=\"fade-word\">important</span> <span class=\"fade-word\">to</span> <span class=\"fade-word\">you.</span>"
+                },
+                {
+                    "acf_fc_layout": "pattern",
+                    "background_image": {
+                        "$img": "images/bg-pattern.jpg",
+                        "alt": ""
+                    },
+                    "heading": "At TrueNorth, we look beyond the numbers.",
+                    "text": "A rich life is greater than the bottom line.",
+                    "text_2": "<p>We believe wealth management should take everything into account - your legacy, your family, your values. Whether you&rsquo;re thinking about retirement, looking ahead or just need a guide, we&rsquo;re here. Welcome to a different kind of wealth management.</p>"
+                },
+                {
+                    "acf_fc_layout": "grid_of_three",
+                    "heading": "So what is the first step? Finding your direction.",
+                    "image": {
+                        "$img": "images/icon01.svg",
+                        "alt": ""
+                    },
+                    "text": "Discover",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>",
+                    "image_2": {
+                        "$img": "images/icon02.svg",
+                        "alt": ""
+                    },
+                    "text_3": "Plan",
+                    "text_4": "<p>Lorem ipsum dolor sit amet.</p>",
+                    "image_3": {
+                        "$img": "images/icon03.svg",
+                        "alt": ""
+                    },
+                    "text_5": "Guide",
+                    "text_6": "<p>Lorem ipsum dolor sit amet.</p>",
+                    "text_7": "<p><a href=\"{{page:meet-your-guide}}\" class=\"uk-button uk-button-gray\">Meet Your Guide</a></p>"
+                },
+                {
+                    "acf_fc_layout": "switcher",
+                    "heading": "How We Help",
+                    "text": "<p>From retirement planning, estate transfer strategies to investments, we&rsquo;ll recommend the tools needed to reach your destination.</p>",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Families & Individuals",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Business Owners",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Advisors",
+                                    "url": "#"
+                                }
+                            }
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "image": {
+                                "$img": "images/hero-families.jpg",
+                                "alt": ""
+                            },
+                            "text": "<p>Retirement planning, estate transfer strategies and investments, built around your goals, your family and your values.</p> <p><a href=\"{{page:services}}\" class=\"uk-button uk-button-secondary\">Learn More</a></p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/hero-business.jpg",
+                                "alt": ""
+                            },
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p> <p><a href=\"{{page:services}}\" class=\"uk-button uk-button-secondary\">Learn More</a></p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/hero-advisors.jpg",
+                                "alt": ""
+                            },
+                            "text": "<p>Lorem ipsum dolor sit amet.</p> <p><a href=\"{{page:services}}\" class=\"uk-button uk-button-secondary\">Learn More</a></p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "news",
+                    "background_image": {
+                        "$img": "images/section-background.png",
+                        "alt": ""
+                    },
+                    "heading": "The latest from TrueNorth",
+                    "text": "Your go-to for news, insights and happenings.",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/news01.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:news-post}}",
+                            "heading": "Story Headline",
+                            "text": "Lorem ipsum dolor sit amet.",
+                            "link": {
+                                "$link": {
+                                    "title": "Read More",
+                                    "url": "{{page:news-post}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/news02.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:news-post}}",
+                            "heading": "Story Headline",
+                            "text": "Lorem ipsum dolor sit amet.",
+                            "link": {
+                                "$link": {
+                                    "title": "Read More",
+                                    "url": "{{page:news-post}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/news03.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:news-post}}",
+                            "heading": "Story Headline",
+                            "text": "Lorem ipsum dolor sit amet.",
+                            "link": {
+                                "$link": {
+                                    "title": "Read More",
+                                    "url": "{{page:news-post}}"
+                                }
+                            }
+                        }
+                    ],
+                    "link_url": "#",
+                    "link_url_2": "#"
+                },
+                {
+                    "acf_fc_layout": "outro",
+                    "background_image": {
+                        "$img": "images/bg-stars.jpg",
+                        "alt": ""
+                    },
+                    "image": {
+                        "$img": "images/truenorth-star.png",
+                        "alt": ""
+                    },
+                    "heading": "People have long used stars to find their place in the world and to chart their course.",
+                    "heading_2": "TrueNorth is here to help you navigate today&rsquo;s challenges and move toward tomorrow&rsquo;s opportunities.",
+                    "text": "<p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-secondary\">Contact Us</a></p>"
+                }
+            ]
+        },
+        "404": {
+            "title": "Page Not Found",
+            "slug": "page-not-found",
+            "type": "page",
+            "excerpt": "The page you were looking for could not be found at TrueNorth Wealth & Impact.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "page_not_found",
+                    "heading": "Page Not Found",
+                    "text": "<p>Sorry, the page you were trying to reach does not exist.</p> <p><a href=\"{{page:index}}\" class=\"uk-button uk-button-secondary\">Return Home</a></p>"
+                }
+            ]
+        },
+        "about": {
+            "title": "About Us",
+            "slug": "about",
+            "type": "page",
+            "excerpt": "Meet the TrueNorth Wealth & Impact team in Joplin, Missouri, and read answers to common questions.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/hero-about.jpg",
+                                "alt": ""
+                            },
+                            "image_2": {
+                                "$img": "images/truenorth-star.png",
+                                "alt": ""
+                            },
+                            "heading": "Find Your TrueNorth",
+                            "text": "Working with us feels like taking a meaningful pause, a deep breath. It’s a chance to look inward, to discover what is really important to you. Our personalized plans aim to address all aspects of life - from personal goals and growing passions through to, of course, finances."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "banner",
+                    "heading": "So what is the first step?<br />Finding your direction.",
+                    "text": "Through our conversations with you, we will uncover where you want to go and what’s needed for your journey. From retirement planning, estate transfer strategies to investments, we’ll recommend the tools needed to reach your destination. Together, we’ll leverage our collective wisdom and experience to help guide your path forward.",
+                    "image": {
+                        "$img": "images/bg-photo01.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "pattern_2",
+                    "background_image": {
+                        "$img": "images/section-background.png",
+                        "alt": ""
+                    },
+                    "heading": "Our Team",
+                    "text": "Together, Bryan Vowels and Troy Stovern have crafted a truly distinctive way of looking at wealth that has served clients for over 20 years.",
+                    "text_2": "<p>We believe wealth planning can mean so much more than the bottom line. This is the philosophy that guides how we advise and how we live our lives.</p>"
+                },
+                {
+                    "acf_fc_layout": "team",
+                    "image": {
+                        "$img": "images/photo-bryan.jpg",
+                        "alt": ""
+                    },
+                    "link_url": "#modal-bryan",
+                    "text": "Bryan Vowels, CFP",
+                    "text_2": ", CFA",
+                    "text_3": "Financial Guide, Founding Partner, CEO",
+                    "link": {
+                        "$link": {
+                            "title": "See More",
+                            "url": "#modal-bryan"
+                        }
+                    },
+                    "image_2": {
+                        "$img": "images/photo-bryan.jpg",
+                        "alt": ""
+                    },
+                    "text_4": "Bryan Vowels, CFP",
+                    "text_5": ", CFA",
+                    "text_6": "<strong>Financial Guide<br />Founding Partner, CEO</strong>",
+                    "text_7": "<p>Meet your guide who can help navigate your situation. Bryan is ready to start running toward your goals because that’s how he approaches his life. Before co-founding TrueNorth, Bryan was a national bank examiner for the U.S. Treasury Department, a banker and served as a financial advisor and branch manager for a national investment firm’s local branch for nearly 20 years. Outside of finance, another passion lies with the ASPIRE Scholarship Program. He founded it together with his wife, Leticia, to support single parents in attaining an education.</p> <p>To recharge his can-do attitude, he loves spending time with his wife, three children (Kendall, Landon, and Jensen) and friends. You can find him kayaking, hiking or in his nirvana, spending time in clear streams fishing for Smallmouth Bass. If he’s not “gone fishing” you’ll have to widen your search to anywhere in the U.S. and overseas because he’s always ready for a travel adventure.</p> <p>His motto? “Carpe Diem” – Seize the Day. Love God, love and serve others, and enjoy the journey.</p>",
+                    "items": [
+                        {
+                            "text": "Credentials:",
+                            "sub_items": [
+                                {
+                                    "item": "Chartered Financial Analyst® Designation (CFA®)"
+                                }
+                            ],
+                            "sub_items_2": [
+                                {
+                                    "text": "CERTIFIED FINANCIAL PLANNER",
+                                    "text_2": "professional"
+                                }
+                            ],
+                            "sub_items_3": [
+                                {
+                                    "item": "MBA – University of Arkansas"
+                                },
+                                {
+                                    "item": "BSBA, Economics and Finance – Missouri Southern State University"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Experience:",
+                            "sub_items": [
+                                {
+                                    "item": "25+ Years of experience in the industry"
+                                },
+                                {
+                                    "item": "Forbes Best in State Wealth Advisors six consecutive years*"
+                                },
+                                {
+                                    "item": "Over 20 years as CEO or Branch Manager"
+                                },
+                                {
+                                    "item": "Twice named 100 best Branch Managers in America by “On Wall Street” Magazine**"
+                                }
+                            ]
+                        }
+                    ],
+                    "text_8": "<p>**The On Wall Street ranking of Top 100 Branch Manager was awarded to BRYAN VOWELS in 2011 for the period of 1/1/2010 – 12/31/2010 and in 2014 for the period of 1/1/2013 – 12/31/2013.</p> <p>On Wall Street's Top 100 Branch Manager Honorees, as identified by On Wall Street, uses criteria, such as dedication to the goal of providing superior client service; ability to identify, recruit, develop, retain and reward talented advisors; and commitment to excellence in creating an effective and competitive marketing strategy. The Honorees are selected from the pool of nominees by judges chosen by On Wall Street and are not indicative of future performance or representative of any one client’s experience. Investors must carefully choose the right advisor for their own situation and perform their own due diligence. Ratings should not be considered an endorsement of the adviser by any client. On Wall Street is not a client of TRUENORTH WEALTH & IMPACT, nor do they receive a fee in exchange for rankings.</p> <p>Certified Financial Planner Board of Standards Center for Financial Planning, Inc. owns and licenses the certification marks CFP®, CERTIFIED FINANCIAL PLANNER™, and CFP® (with plaque design) in the United States to Certified Financial Planner Board of Standards, Inc., which authorizes individuals who successfully complete the organization’s initial and ongoing certification requirements to use the certification marks.</p>",
+                    "image_3": {
+                        "$img": "images/photo-troy.jpg",
+                        "alt": ""
+                    },
+                    "link_url_2": "#modal-troy",
+                    "text_9": "Troy Stovern, CFP®",
+                    "text_10": "Financial Guide, Founding Partner, COO",
+                    "link_2": {
+                        "$link": {
+                            "title": "See More",
+                            "url": "#modal-troy"
+                        }
+                    },
+                    "image_4": {
+                        "$img": "images/photo-troy.jpg",
+                        "alt": ""
+                    },
+                    "text_11": "Troy Stovern, CFP",
+                    "text_12": "<strong>Financial Guide<br />Founding Partner, COO</strong>",
+                    "text_13": "<p>Set out on your financial journey with confidence, knowing Troy is your seasoned guide, skilled at helping navigate the twists and turns of life. He’s taking note of your coordinates and marking the trail ahead to make sure every step is a meaningful one. Just like he’s done in his own life. Troy brings over 20 years of financial experience to the team. Troy's personal mission is to be the best financial guide and teacher for his clients so that they are free to spend their time exactly how they want.</p> <p>When he’s not acting as a compass for clients’ journeys, Troy and his wife, Kristin, are also enjoying the journey of life along with their three children. Together, they’re making memories hiking, spending time in the mountains, hanging out with family and friends by the pool or watching their youngest son play a lot of soccer and basketball games. Troy also enjoys cycling, the Kansas City Chiefs, St. Louis Cardinals and the trials and tribulations of Mizzou sports.</p>",
+                    "items_3": [
+                        {
+                            "text": "Credentials:",
+                            "sub_items": [
+                                {
+                                    "text": "CERTIFIED FINANCIAL PLANNER",
+                                    "text_2": "professional"
+                                }
+                            ],
+                            "sub_items_2": [
+                                {
+                                    "item": "BSBA, Economics and Finance – Missouri Southern State University"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "text": "Experience:",
+                            "sub_items": [
+                                {
+                                    "item": "20+ Years of experience in the industry"
+                                },
+                                {
+                                    "item": "Forbes Best in State Wealth Advisors six consecutive years*"
+                                },
+                                {
+                                    "item": "Past President of Children’s Haven of Southwest Missouri and former campaign co-chair for the United Way"
+                                },
+                                {
+                                    "item": "Current Chair of The Philanthropic Society Explore Committee"
+                                }
+                            ]
+                        }
+                    ],
+                    "text_14": "<p>Certified Financial Planner Board of Standards Center for Financial Planning, Inc. owns and licenses the certification marks CFP®, CERTIFIED FINANCIAL PLANNER™, and CFP® (with plaque design) in the United States to Certified Financial Planner Board of Standards, Inc., which authorizes individuals who successfully complete the organization’s initial and ongoing certification requirements to use the certification marks.</p>",
+                    "items_5": [
+                        {
+                            "css_class": "uk-cover-container uk-transition-toggle uk-background-primary",
+                            "image": {
+                                "$img": "images/photo-cari.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "#modal-cari",
+                            "text": "Cari Ray",
+                            "text_2": "Director of Operations",
+                            "link": {
+                                "$link": {
+                                    "title": "See More",
+                                    "url": "#modal-cari"
+                                }
+                            },
+                            "element_id": "modal-cari",
+                            "image_2": {
+                                "$img": "images/photo-cari.jpg",
+                                "alt": ""
+                            },
+                            "heading": "Cari Ray",
+                            "text_3": "<strong>Director of Operations</strong>",
+                            "text_4": "<p>Operations leader and first point of contact for account questions, Cari is keeping us all in line and marching forward. She is caring, understanding, and will conquer the terrain. Every crew needs a Cari. Her knowledge and experience ensure our clients receive the best possible service.</p> <p>Outside of the TrueNorth grounds, she enjoys spending time with her husband, Jason, and two sons. Her whole crew loves all outdoor activities including fishing, hunting, and gardening.</p>",
+                            "sub_items": [
+                                {
+                                    "item": "20+ years of experience"
+                                },
+                                {
+                                    "item": "Joined the team in 2017 after spending the previous 14 years as Assistant Branch Manager at Southwest Missouri Bank in Joplin, MO."
+                                }
+                            ]
+                        },
+                        {
+                            "css_class": "uk-cover-container uk-background-primary uk-transition-toggle",
+                            "image": {
+                                "$img": "images/photo-meagan.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "#modal-maegan",
+                            "text": "Maegan Linden",
+                            "text_2": "Director of Client Experience",
+                            "link": {
+                                "$link": {
+                                    "title": "See More",
+                                    "url": "#modal-maegan"
+                                }
+                            },
+                            "element_id": "modal-maegan",
+                            "image_2": {
+                                "$img": "images/photo-meagan.jpg",
+                                "alt": ""
+                            },
+                            "heading": "Maegan Linden",
+                            "text_3": "<strong>Director of Client Experience</strong>",
+                            "text_4": "<p>As our team member looking over your experience, Maegan keeps everything up to TrueNorth standards. Thanks to her, you won’t be getting lost on a winding path. Your experience should be seamless and stress-free from the moment you contact us. She’ll be ensuring the entirety of your planning process remains enjoyable.</p> <p>When she’s not keeping your path up to code, she enjoys spending time outside with her family and friends at the pool and biking. Maegan and her husband, Alan, live a fun-filled life with their son and daughter.</p>",
+                            "sub_items": [
+                                {
+                                    "item": "15 years of experience, 10+ years with the team."
+                                },
+                                {
+                                    "item": "Missouri Southern State University with a bachelor’s degree in marketing"
+                                },
+                                {
+                                    "item": "Volunteers at Hope City Church in Joplin, MO and at her son’s school."
+                                }
+                            ]
+                        }
+                    ],
+                    "image_5": {
+                        "$img": "images/icon01.svg",
+                        "alt": ""
+                    },
+                    "text_15": "CERTIFIED FINANCIAL PLANNER",
+                    "text_16": "professional",
+                    "items_6": [
+                        {
+                            "image": {
+                                "$img": "images/icon02.svg",
+                                "alt": ""
+                            },
+                            "text": "<p>Forbes Best-In-State Wealth Advisors<br />(2018-2023)*</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon03.svg",
+                                "alt": ""
+                            },
+                            "text": "<p>CFA® Chartered Financial Analyst®</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "default",
+                    "image": {
+                        "$img": "images/photo02.jpg",
+                        "alt": ""
+                    },
+                    "heading": "A place to focus your goals.",
+                    "text": "<p>Our 12-acre property in Joplin, MO is our TrueNorth made real – a space intentionally created to facilitate our approach of helping people align their wealth goals with their identity and purpose. Here, among the serenity of nature, our clients can take a deep breath, and completely focus on the path ahead. We’re so grateful we’re able to create a space where clients can truly ground themselves as we plan for their future.</p>"
+                },
+                {
+                    "acf_fc_layout": "gallery",
+                    "heading": "A rich life is greater than the bottom line.",
+                    "text": "TrueNorth believes in being of service to others. Just as we advocate for our clients, we believe in building a better community for all. TrueNorth has committed to give a portion of revenue to charitable organizations throughout the region.",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/gallery01.jpg",
+                                "alt": ""
+                            },
+                            "text": "<p>Photo caption.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/gallery02.jpg",
+                                "alt": ""
+                            },
+                            "text": "<p>Photo caption.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/gallery03.jpg",
+                                "alt": ""
+                            },
+                            "text": "<p>Photo caption.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/gallery04.jpg",
+                                "alt": ""
+                            },
+                            "text": "<p>Photo caption.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/gallery05.jpg",
+                                "alt": ""
+                            },
+                            "text": "<p>Photo caption.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/photo03.jpg",
+                                "alt": ""
+                            },
+                            "text": "<p>Photo caption.</p>"
+                        }
+                    ],
+                    "text_2": "<p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-secondary\">Find Out More</a></p>"
+                },
+                {
+                    "acf_fc_layout": "pattern_3",
+                    "background_image": {
+                        "$img": "images/section-background.png",
+                        "alt": ""
+                    },
+                    "heading": "FAQ",
+                    "text": "We believe in a truly different way of looking at wealth. See how we can help you find your purpose.",
+                    "items": [
+                        {
+                            "text": "What is a financial advisor?",
+                            "text_2": "<p>A financial advisor is an investment professional who can assist you in creating and implementing a personalized plan to pursue your financial goals, from college planning to retirement and more. At TrueNorth, we see ourselves as stewards of resources; so we go beyond traditional financial advisory responsibilities, looking for ways to shield clients from unexpected life changes and to leverage your wealth for causes that are meaningful to you.</p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Are you a fiduciary?",
+                            "text_2": "<p>Yes. By adhering to this title, we abide by the definition of fiduciaries, which means we are legally required to put the clients’ interests ahead of our own. We have a duty to act in the best financial interests of you and are held to the highest standards of conduct. And we proudly hold ourselves to that standard.</p>"
+                        },
+                        {
+                            "text": "How do you get paid?",
+                            "text_2": "<p>In short, the better you do, the better we do. From a financial standpoint, yes, we do have an incentive to help you grow your wealth. We charge fees based on a percentage of assets under management and we assess those quarterly. We can speak to specifics in-person as our fees vary according to various factors and services.</p>"
+                        },
+                        {
+                            "text": "Who is your custodian?",
+                            "text_2": "<p>There’s a lot we could share here, but we employ the services of First Clearing and TradePMR for the back-end of our investing operations. If you want all the specifics, please reach out to us.</p>"
+                        },
+                        {
+                            "text": "What are your qualifications?",
+                            "text_2": "<p>Bryan and Troy have over 45 combined years of experience in the financial services industry, both having worked as national bank examiners for the U.S. Treasury Department. They’re both CERTIFIED FINANCIAL PLANNERTM professionals (CFP®), meaning they adhere to a professional Code of Ethics and fulfill annual continuing education requirements. Bryan and Troy have consistently been recognized and ranked as Forbes Best-In-State Wealth Advisors (2018-2023). For more information, visit our About Us page at findtruenorth.com.</p>"
+                        },
+                        {
+                            "text": "How will our relationship work?",
+                            "text_2": "<p>As part of a multi-phase discovery process, TrueNorth will create a fully customized plan, based on your goals, needs, and financial situation. Once approved, we’ll implement your plan and continue to check in. We’ll share quarterly reports and schedule periodic review meetings to stay up to date with any life changes. You’ll continue to hear from us and we’ll want to continue hearing from you. For a full description of our process, visit our Services page at findtruenorth.com.</p>"
+                        },
+                        {
+                            "text": "What asset allocation will you use?",
+                            "text_2": "<p>Asset allocation can mean something different for every person we work with. How we choose this will be determined by the level of risk you’re comfortable with, your age and your current financial situation.</p>"
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Find Your Purpose",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                }
+            ]
+        },
+        "client-portal": {
+            "title": "Client Portal",
+            "slug": "client-portal",
+            "type": "page",
+            "excerpt": "Access your TrueNorth Wealth & Impact client accounts and planning tools.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_3",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/hero-news.jpg",
+                                "alt": ""
+                            },
+                            "image_2": {
+                                "$img": "images/truenorth-star.png",
+                                "alt": ""
+                            },
+                            "text": "Welcome To",
+                            "heading": "TrueNorth Client Portal"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "download",
+                    "text": "Use the links below for access to your account and planning resources.",
+                    "items": [
+                        {
+                            "heading": "TradePMR Access Online",
+                            "sub_items": [
+                                {
+                                    "item": "View your TrueNorth accounts / balances"
+                                },
+                                {
+                                    "item": "Change your delivery preferences – go paperless"
+                                },
+                                {
+                                    "item": "Download tax docs"
+                                },
+                                {
+                                    "item": "Download statement"
+                                }
+                            ],
+                            "link": {
+                                "$link": {
+                                    "title": "Enter",
+                                    "url": "https://tradepmr.fccaccessonline.com/"
+                                }
+                            }
+                        },
+                        {
+                            "heading": "RightCapital",
+                            "sub_items": [
+                                {
+                                    "item": "Securely upload statements, tax docs"
+                                },
+                                {
+                                    "item": "View plan"
+                                }
+                            ],
+                            "link": {
+                                "$link": {
+                                    "title": "Enter",
+                                    "url": "https://app.rightcapital.com/account/login?cobrand=GM-0E4Z7SWNzhqgdYZ342Q&type=client"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "contact": {
+            "title": "Contact",
+            "slug": "contact",
+            "type": "page",
+            "excerpt": "Contact TrueNorth Wealth & Impact in Joplin, Missouri by phone, email or form.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_4",
+                    "background_image": {
+                        "$img": "images/hero-contact.jpg",
+                        "alt": ""
+                    },
+                    "text": "Contact Us",
+                    "heading": "Let&rsquo;s start the conversation.",
+                    "text_2": "Reach out with any questions. We look forward to hearing from you."
+                },
+                {
+                    "acf_fc_layout": "contact_details",
+                    "background_image": {
+                        "$img": "images/bg-pattern03.png",
+                        "alt": ""
+                    },
+                    "heading": "Contact Us",
+                    "text": "<p>4037 Gateway Drive<br>Joplin, MO 64804</p> <p>Phone:<br><a href=\"tel:417-434-9400\" class=\"uk-link-reset\">417-434-9400</a></p> <p>Fax:<br>417-434-9405</p> <p>E-mail:<br><a href=\"mailto:info@findtruenorth.com\" class=\"uk-link-reset\">info@findtruenorth.com</a></p>",
+                    "embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3186.0941419273854!2d-94.4792512!3d37.0075504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87c8637d6fa1d663%3A0x8a58eef8c7c0f149!2s4037%20Gateway%20Dr%2C%20Joplin%2C%20MO%2064804!5e0!3m2!1sen!2sus!4v1715878067284!5m2!1sen!2sus"
+                },
+                {
+                    "acf_fc_layout": "signup",
+                    "background_image": {
+                        "$img": "images/section-background.png",
+                        "alt": ""
+                    },
+                    "heading": "Subscribe To Our Quarterly Email."
+                }
+            ]
+        },
+        "meet-your-guide": {
+            "title": "Meet Your Guide",
+            "slug": "meet-your-guide",
+            "type": "page",
+            "excerpt": "Meet your TrueNorth guide, schedule a conversation and download free planning guides.",
+            "hide_header": true,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "header",
+                    "link_url": "{{page:index}}",
+                    "image": {
+                        "$img": "images/logo.svg",
+                        "alt": "TrueNorth Wealth & Impact"
+                    }
+                },
+                {
+                    "acf_fc_layout": "hero_5",
+                    "background_image": {
+                        "$img": "images/bg-stars2.jpg",
+                        "alt": ""
+                    },
+                    "video_url": "{{asset:images/brand-video.mp4}}",
+                    "text": "Watch Video",
+                    "link_url": "{{asset:images/brand-video.mp4}}",
+                    "image": {
+                        "$img": "images/truenorth-star.png",
+                        "alt": ""
+                    },
+                    "text_2": "Let Your Purpose",
+                    "heading": "direct your<br />financial plan",
+                    "link": {
+                        "$link": {
+                            "title": "Schedule a Meeting",
+                            "url": "#schedule"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "intro",
+                    "background_image": {
+                        "$img": "images/section-background.png",
+                        "alt": ""
+                    },
+                    "heading": "At TrueNorth, we look beyond the numbers.",
+                    "text": "We believe wealth management should take everything into account - your legacy, your family, your values. Whether you’re thinking about retirement, looking ahead or just need a guide, we’re here. Welcome to a different kind of wealth management.",
+                    "text_2": "<strong>Schedule a meeting with Bryan or Troy today.</strong>",
+                    "image": {
+                        "$img": "images/photo-bryan.jpg",
+                        "alt": ""
+                    },
+                    "link_url": "#modal-meet-bryan",
+                    "text_3": "Bryan Vowels, CFP",
+                    "text_4": ", CFA",
+                    "text_5": "Financial Guide<br>Founding Partner, CEO",
+                    "link": {
+                        "$link": {
+                            "title": "Schedule",
+                            "url": "#modal-meet-bryan"
+                        }
+                    },
+                    "image_2": {
+                        "$img": "images/photo-troy.jpg",
+                        "alt": ""
+                    },
+                    "link_url_2": "#modal-meet-troy",
+                    "text_6": "Troy Stovern, CFP",
+                    "text_7": "Financial Guide<br>Founding Partner, COO",
+                    "link_2": {
+                        "$link": {
+                            "title": "Schedule",
+                            "url": "#modal-meet-troy"
+                        }
+                    },
+                    "text_8": "Or call us at 417-434-9400 to schedule a meeting.",
+                    "text_9": "Our complimentary <strong>Meet Your Guide</strong> meeting is an opportunity to determine whether we’re the right guide for you and to answer your questions."
+                },
+                {
+                    "acf_fc_layout": "modal_meet_bryan",
+                    "element_id": "modal-meet-bryan",
+                    "data_src": "https://meetings.hubspot.com/frankel-media/meet-with-bryan?embed=true"
+                },
+                {
+                    "acf_fc_layout": "modal_meet_bryan",
+                    "element_id": "modal-meet-troy",
+                    "data_src": "https://meetings.hubspot.com/frankel-media/meet-with-troy?embed=true"
+                },
+                {
+                    "acf_fc_layout": "guides",
+                    "image": {
+                        "$img": "images/truenorth-star.png",
+                        "alt": ""
+                    },
+                    "text": "We Know You Have Questions.",
+                    "heading": "Think of us as a resource.",
+                    "text_2": "We’ve brought together some of the collective wisdom that has helped so many of our clients. Four free guides &mdash; enter your email once to open all of them.",
+                    "items": [
+                        {
+                            "text": "Families &amp; Individuals",
+                            "sub_items": [
+                                {
+                                    "link_url": "https://findtruenorth.com/wp-content/uploads/2025/05/when-should-i-invest.pdf",
+                                    "image": {
+                                        "$img": "images/how-invest.png",
+                                        "alt": "When Should I Invest? guide cover"
+                                    },
+                                    "text": "PDF",
+                                    "heading": "When Should I Invest?",
+                                    "text_2": "Timing, risk and staying the course: how to decide when to put your money to work.",
+                                    "link_url_2": "https://findtruenorth.com/wp-content/uploads/2025/05/when-should-i-invest.pdf",
+                                    "inner_items": [
+                                        {
+                                            "css_class": "when-locked",
+                                            "uk_icon": "icon: lock; ratio: .8",
+                                            "text": "Unlock Guide"
+                                        },
+                                        {
+                                            "css_class": "when-open",
+                                            "uk_icon": "icon: file-pdf; ratio: .8",
+                                            "text": "Open PDF"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "link_url": "https://findtruenorth.com/wp-content/uploads/2025/05/give-with-purpose.pdf",
+                                    "image": {
+                                        "$img": "images/how-give.png",
+                                        "alt": "How Can I Give With Purpose and Make an Impact? guide cover"
+                                    },
+                                    "text": "PDF",
+                                    "heading": "How Can I Give With Purpose and Make an Impact?",
+                                    "text_2": "Ways to align your giving with your values and build a lasting legacy.",
+                                    "link_url_2": "https://findtruenorth.com/wp-content/uploads/2025/05/give-with-purpose.pdf",
+                                    "inner_items": [
+                                        {
+                                            "css_class": "when-locked",
+                                            "uk_icon": "icon: lock; ratio: .8",
+                                            "text": "Unlock Guide"
+                                        },
+                                        {
+                                            "css_class": "when-open",
+                                            "uk_icon": "icon: file-pdf; ratio: .8",
+                                            "text": "Open PDF"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "text": "Business Owners &amp; Businesses",
+                            "sub_items": [
+                                {
+                                    "link_url": "https://findtruenorth.com/wp-content/uploads/2025/05/how-can-i-prepare-my-business.pdf",
+                                    "image": {
+                                        "$img": "images/how-prep.png",
+                                        "alt": "How Can I Prepare My Business for the Future? guide cover"
+                                    },
+                                    "text": "PDF",
+                                    "heading": "How Can I Prepare My Business for the Future?",
+                                    "text_2": "Succession, growth and exit planning so your business is ready for what comes next.",
+                                    "link_url_2": "https://findtruenorth.com/wp-content/uploads/2025/05/how-can-i-prepare-my-business.pdf",
+                                    "inner_items": [
+                                        {
+                                            "css_class": "when-locked",
+                                            "uk_icon": "icon: lock; ratio: .8",
+                                            "text": "Unlock Guide"
+                                        },
+                                        {
+                                            "css_class": "when-open",
+                                            "uk_icon": "icon: file-pdf; ratio: .8",
+                                            "text": "Open PDF"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "link_url": "https://findtruenorth.com/wp-content/uploads/2025/05/business-financial-future.pdf",
+                                    "image": {
+                                        "$img": "images/how-business.png",
+                                        "alt": "How Does My Business Financial Future Affect My Family? guide cover"
+                                    },
+                                    "text": "PDF",
+                                    "heading": "How Does My Business&rsquo; Financial Future Affect My Family?",
+                                    "text_2": "Connecting your business plan to your family&rsquo;s long-term security.",
+                                    "link_url_2": "https://findtruenorth.com/wp-content/uploads/2025/05/business-financial-future.pdf",
+                                    "inner_items": [
+                                        {
+                                            "css_class": "when-locked",
+                                            "uk_icon": "icon: lock; ratio: .8",
+                                            "text": "Unlock Guide"
+                                        },
+                                        {
+                                            "css_class": "when-open",
+                                            "uk_icon": "icon: file-pdf; ratio: .8",
+                                            "text": "Open PDF"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Unlock All 4 Free Guides",
+                            "url": "#modal-download"
+                        }
+                    },
+                    "text_3": "Your guides are unlocked &mdash; click any cover to open the PDF."
+                },
+                {
+                    "acf_fc_layout": "email_gate_for_the_guides",
+                    "image": {
+                        "$img": "images/truenorth-star.png",
+                        "alt": ""
+                    },
+                    "heading": "Get the free guides",
+                    "text": "<p>Submit your email to access guides on common financial planning questions for families and business owners.</p>"
+                },
+                {
+                    "acf_fc_layout": "grid_of_three",
+                    "heading": "So what is the first step? Finding your direction.",
+                    "image": {
+                        "$img": "images/icon01.svg",
+                        "alt": ""
+                    },
+                    "text": "Discover",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>",
+                    "image_2": {
+                        "$img": "images/icon02.svg",
+                        "alt": ""
+                    },
+                    "text_3": "Plan",
+                    "text_4": "<p>Lorem ipsum dolor sit amet.</p>",
+                    "image_3": {
+                        "$img": "images/icon03.svg",
+                        "alt": ""
+                    },
+                    "text_5": "Guide",
+                    "text_6": "<p>Lorem ipsum dolor sit amet.</p>",
+                    "text_7": "<p><a href=\"#schedule\" class=\"uk-button uk-button-secondary\">Schedule a Meeting</a></p>"
+                },
+                {
+                    "acf_fc_layout": "content",
+                    "text": "Certified Financial Planner Board of Standards Center for Financial Planning, Inc. owns and licenses the certification marks CFP®, CERTIFIED FINANCIAL PLANNER™, and CFP® (with plaque design) in the United States to Certified Financial Planner Board of Standards, Inc., which authorizes individuals who successfully complete the organization’s initial and ongoing certification requirements to use the certification marks"
+                }
+            ]
+        },
+        "news": {
+            "title": "News",
+            "slug": "news",
+            "type": "page",
+            "excerpt": "News and updates from TrueNorth Wealth & Impact.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_6",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/hero-news.jpg",
+                                "alt": ""
+                            },
+                            "image_2": {
+                                "$img": "images/truenorth-star.png",
+                                "alt": ""
+                            },
+                            "heading": "The Latest Adventures<br>and Insights from TrueNorth."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "stories",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/news01.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:news-post}}",
+                            "heading": "Story Headline",
+                            "text": "<p>All of our plans are unique to you. We engage in a proprietary process that allows us to get to know you. Then, from there we can build a comprehensive plan that&rsquo;s solely you and guided by your TrueNorth.</p> <p><a href=\"{{page:news-post}}\" class=\"uk-button uk-button-secondary\">Read More</a></p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/news02.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:news-post}}",
+                            "heading": "Story Headline",
+                            "text": "<p>All of our plans are unique to you. We engage in a proprietary process that allows us to get to know you. Then, from there we can build a comprehensive plan that&rsquo;s solely you and guided by your TrueNorth.</p> <p><a href=\"{{page:news-post}}\" class=\"uk-button uk-button-secondary\">Read More</a></p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/news03.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:news-post}}",
+                            "heading": "Story Headline",
+                            "text": "<p>All of our plans are unique to you. We engage in a proprietary process that allows us to get to know you. Then, from there we can build a comprehensive plan that&rsquo;s solely you and guided by your TrueNorth.</p> <p><a href=\"{{page:news-post}}\" class=\"uk-button uk-button-secondary\">Read More</a></p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "signup",
+                    "background_image": {
+                        "$img": "images/section-background.png",
+                        "alt": ""
+                    },
+                    "heading": "Subscribe To Our Quarterly Email."
+                }
+            ]
+        },
+        "news-post": {
+            "title": "Story Headline",
+            "slug": "story-headline",
+            "type": "post",
+            "excerpt": "Read the latest story from TrueNorth Wealth & Impact.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "story",
+                    "text": "<p><a href=\"{{page:news}}\">&laquo; Back to News</a></p>",
+                    "image": {
+                        "$img": "images/news01.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Story Headline",
+                    "text_2": "Month 00, 2025",
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p> <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> <p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-secondary\">Contact Us</a></p>"
+                }
+            ]
+        },
+        "services": {
+            "title": "Services",
+            "slug": "services",
+            "type": "page",
+            "excerpt": "Wealth planning services for individuals, families, business owners and advisors from TrueNorth Wealth & Impact.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_7",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/hero-services.jpg",
+                                "alt": ""
+                            },
+                            "image_2": {
+                                "$img": "images/truenorth-star.png",
+                                "alt": ""
+                            },
+                            "text": "Our Services",
+                            "heading": "Navigating your path forward"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "intro_2",
+                    "background_image": {
+                        "$img": "images/section-background.png",
+                        "alt": ""
+                    },
+                    "heading": "How will our relationship work?",
+                    "text": "<p>As part of a multi-phase discovery process, TrueNorth will create a fully customized plan, based on your goals, needs, and financial situation. Once approved, we&rsquo;ll implement your plan and continue to check in. We&rsquo;ll share quarterly reports and schedule periodic review meetings to stay up to date with any life changes.</p>"
+                },
+                {
+                    "acf_fc_layout": "process",
+                    "background_image": {
+                        "$img": "images/bg-scroll.jpg",
+                        "alt": ""
+                    },
+                    "image": {
+                        "$img": "images/truenorth-star.png",
+                        "alt": ""
+                    },
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 0",
+                            "text": "01",
+                            "text_2": "Step 1",
+                            "heading": "Discover",
+                            "text_3": "<p>We start by getting to know you&mdash;your goals, your family and what matters most.</p>"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 150",
+                            "text": "02",
+                            "text_2": "Step 2",
+                            "heading": "Plan",
+                            "text_3": "<p>We build a comprehensive plan that&rsquo;s solely you and guided by your TrueNorth.</p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 300",
+                            "text": "03",
+                            "text_2": "Step 3",
+                            "heading": "Implement",
+                            "text_3": "<p>Once approved, we&rsquo;ll implement your plan and continue to check in.</p>"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 450",
+                            "text": "04",
+                            "text_2": "Step 4",
+                            "heading": "Review",
+                            "text_3": "<p>We&rsquo;ll share quarterly reports and schedule periodic review meetings to stay up to date with any life changes.</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "switcher_2",
+                    "heading": "Learn More About Our Services",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Families & Individuals",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Business Owners",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Advisors",
+                                    "url": "#"
+                                }
+                            }
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "uk_tab": "connect: #tab-sec1; animation: uk-animation-fade",
+                            "sub_items": [
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Overview",
+                                            "url": "#"
+                                        }
+                                    }
+                                },
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Section",
+                                            "url": "#"
+                                        }
+                                    }
+                                },
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Section",
+                                            "url": "#"
+                                        }
+                                    }
+                                }
+                            ],
+                            "element_id": "tab-sec1",
+                            "sub_items_2": [
+                                {
+                                    "text": "<p>Retirement planning, estate transfer strategies and investments, built around your goals, your family and your values.</p>"
+                                },
+                                {
+                                    "text": "<p>Lorem ipsum dolor sit amet.</p>"
+                                },
+                                {
+                                    "text": "<p>Lorem ipsum dolor sit amet.</p>"
+                                }
+                            ]
+                        },
+                        {
+                            "uk_tab": "connect: #tab-sec2; animation: uk-animation-fade",
+                            "sub_items": [
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Overview",
+                                            "url": "#"
+                                        }
+                                    }
+                                },
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Section",
+                                            "url": "#"
+                                        }
+                                    }
+                                },
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Section",
+                                            "url": "#"
+                                        }
+                                    }
+                                }
+                            ],
+                            "element_id": "tab-sec2",
+                            "sub_items_2": [
+                                {
+                                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>"
+                                },
+                                {
+                                    "text": "<p>Lorem ipsum dolor sit amet.</p>"
+                                },
+                                {
+                                    "text": "<p>Lorem ipsum dolor sit amet.</p>"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Overview",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Section",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Section",
+                                    "url": "#"
+                                }
+                            }
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "text": "<p>Lorem ipsum dolor sit amet.</p>"
+                        },
+                        {
+                            "text": "<p>Lorem ipsum dolor sit amet.</p>"
+                        },
+                        {
+                            "text": "<p>Lorem ipsum dolor sit amet.</p>"
+                        }
+                    ],
+                    "text": "TrueNorth does not provide tax, legal or accounting advice."
+                },
+                {
+                    "acf_fc_layout": "outro_2",
+                    "background_image": {
+                        "$img": "images/section-background.png",
+                        "alt": ""
+                    },
+                    "heading": "Ready to find your direction?",
+                    "text": "<p>Our complimentary <strong>Meet Your Guide</strong> meeting is an opportunity to determine whether we&rsquo;re the right guide for you and to answer your questions.</p> <p><a href=\"{{page:meet-your-guide}}\" class=\"uk-button uk-button-secondary\">Schedule a Meeting</a></p>"
+                }
+            ]
+        }
+    }
+}
